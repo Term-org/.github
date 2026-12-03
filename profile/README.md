@@ -40,8 +40,8 @@ package before it installs anything.
 | Repository | What it is |
 | --- | --- |
 | [TermApp](https://github.com/Term-org/TermApp) | The apps: TermOne, TermTwo, TermThree and TermFour |
-| [TP](https://github.com/Term-org/TP) | Term Packages: the build system and the main package repository |
-| [TCP](https://github.com/Term-org/TCP) | Term Community Packages: recipes from the community |
+| [TP](https://github.com/Term-org/TP) | Term Packages: the build system and the main repository, for system software and for packages of organizations and maintainers that many people depend on |
+| [TCP](https://github.com/Term-org/TCP) | Term Community Packages: a separate repository for packages by anyone, including people nobody knows yet |
 | [TermAPI](https://github.com/Term-org/TermAPI) | Plugin app: Shizuku and commands that need more rights |
 | [TermWidget](https://github.com/Term-org/TermWidget) | Home screen widget, shortcuts and scripts that start with the phone |
 | [TermStyle](https://github.com/Term-org/TermStyle) | Colors and fonts |
